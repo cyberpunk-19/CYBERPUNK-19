@@ -2,13 +2,21 @@
 
 Welcome to my GitHub profile!
 
-I'm an aspiring software developer who enjoys learning new technologies, solving problems, and building projects.
+I'm an aspiring software developer interested in Artificial Intelligence, Machine Learning, and software development. I enjoy exploring new technologies, learning programming concepts, and building projects.
 
 ### 🚀 About Me
 - 🎓 Computer Science Engineering Student
+- 🤖 Interested in Artificial Intelligence & Machine Learning
 - 💻 Learning Java and Data Structures & Algorithms
-- 🤖 Interested in AI/ML and software development
-- 🌱 Currently improving my programming and development skills
+- 🌱 Exploring AI/ML concepts and software development
+- 🔭 Working on practical projects and improving my technical skills
+
+### 🧠 Areas of Interest
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Rain Prediction & Forecasting
+- Software Development
+- Data Structures & Algorithms
 
 ### 🛠️ Technologies & Tools
 - Java
@@ -20,10 +28,10 @@ I'm an aspiring software developer who enjoys learning new technologies, solving
 
 ### 📂 Projects
 - **Intelli Rain** – Rain prediction and forecasting project.
-- **Student Expense Tracker** – A web application for tracking expenses.
 
 ### 🎯 Goals
 - Strengthen my programming fundamentals
+- Explore AI/ML applications
 - Practice DSA consistently
 - Build real-world projects
 - Grow as a software developer
