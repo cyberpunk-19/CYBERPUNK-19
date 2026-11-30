@@ -14,7 +14,6 @@ I'm an aspiring software developer interested in Artificial Intelligence, Machin
 ### 🧠 Areas of Interest
 - Artificial Intelligence (AI)
 - Machine Learning (ML)
-- Rain Prediction & Forecasting
 - Software Development
 - Data Structures & Algorithms
 
@@ -28,6 +27,7 @@ I'm an aspiring software developer interested in Artificial Intelligence, Machin
 
 ### 📂 Projects
 - **Intelli Rain** – Rain prediction and forecasting project.
+- **Spendly** - Making student finance management smarter, simpler and more organized. 💜
 
 ### 🎯 Goals
 - Strengthen my programming fundamentals
