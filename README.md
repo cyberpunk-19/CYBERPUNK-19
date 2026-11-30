@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey there! 👋 I'm a Computer Science Engineering Student
 
-<!--
-**cyberpunk-19/CYBERPUNK-19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+I'm an aspiring software developer who enjoys learning new technologies, solving problems, and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Computer Science Engineering Student
+- 💻 Learning Java and Data Structures & Algorithms
+- 🤖 Interested in AI/ML and software development
+- 🌱 Currently improving my programming and development skills
+
+### 🛠️ Technologies & Tools
+- Java
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+### 📂 Projects
+- **Intelli Rain** – Rain prediction and forecasting project.
+- **Student Expense Tracker** – A web application for tracking expenses.
+
+### 🎯 Goals
+- Strengthen my programming fundamentals
+- Practice DSA consistently
+- Build real-world projects
+- Grow as a software developer
+
+### 🤝 Let's Connect!
+Thanks for visiting my profile. Feel free to explore my repositories!
